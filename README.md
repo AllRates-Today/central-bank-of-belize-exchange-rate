@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by Central Bank of Belize — 8 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-04 by Central Bank of Belize — 8 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| CAD | BZD | buy | 1.3893 |
-| CAD | BZD | sell | 1.4139 |
-| EUR | BZD | buy | 2.1451 |
-| EUR | BZD | sell | 2.1829 |
-| GBP | BZD | buy | 2.5719 |
-| GBP | BZD | sell | 2.6173 |
+| CAD | BZD | buy | 1.3877 |
+| CAD | BZD | sell | 1.4299 |
+| EUR | BZD | buy | 2.1359 |
+| EUR | BZD | sell | 2.2009 |
+| GBP | BZD | buy | 2.5602 |
+| GBP | BZD | sell | 2.6382 |
 | USD | BZD | buy | 2 |
 | USD | BZD | sell | 2.0175 |
 
